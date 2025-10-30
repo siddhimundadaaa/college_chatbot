@@ -1,0 +1,32 @@
+{
+  "questions": [
+    {
+      "question": "what are the admission requirements",
+      "answer": "Admission requires a high school diploma with a minimum GPA of 3.0. The application deadline is June 30th."
+    },
+    {
+      "question": "what courses do you offer",
+      "answer": "We offer courses in Computer Science, Electronics, and Mechanical Engineering. Which are you interested in?"
+    },
+    {
+      "question": "what are the library hours",
+      "answer": "The library is open from 9 AM to 4 PM on weekdays."
+    },
+    {
+      "question": "how can I contact the office",
+      "answer": "You can contact the main office at (+91) 456-7890 or email them at office@vupune.ac.in."
+    },
+    {
+      "question": "what is the location of the college",
+      "answer": "Our campus is located at Vishwakarma University, Pune, Maharashtra."
+    },
+    {
+      "question": "hi",
+      "answer": "Hello there! How can I assist you today?"
+    },
+    {
+      "question": "hello",
+      "answer": "Hello there! How can I assist you today?"
+    }
+  ]
+}
